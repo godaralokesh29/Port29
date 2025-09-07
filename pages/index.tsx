@@ -31,7 +31,7 @@ export default function Portfolio() {
         {/* Intro Text */}
         <div className="w-full max-w-2xl mb-10 px-4">
           <p className="text-white/90 text-lg leading-relaxed text-balance">
-            Connect with me to explore innovative AI solutions and full-stack development projects. Let's build the
+            Connect with me to explore innovative AI solutions and full-stack development projects. Let&apos;s build the
             future together with cutting-edge technology.
           </p>
         </div>
